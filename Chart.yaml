@@ -2,10 +2,10 @@ apiVersion: v2
 name: cloudkitty
 description: A Helm chart for Openstack Cloudkitty
 type: application
-version: 3.2.1
-appVersion: "22.0.0-10-g44288d7-9-16"
+version: 3.2.2
+appVersion: 22.0.0-10-g44288d7-12-18
 sources:
-  - https://github.com/NeCTAR-RC/cloudkitty-helm.git
+- https://github.com/NeCTAR-RC/cloudkitty-helm.git
 dependencies:
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
