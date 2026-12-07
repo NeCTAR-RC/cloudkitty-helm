@@ -1,9 +1,9 @@
 dependencies:
 - name: redis
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.3.17
+  version: 28.3.19
 - name: nectarlib
   repository: oci://registry.rc.nectar.org.au/nectar-helm
   version: 4.6.0
-digest: sha256:854e90d2bb3ca145052ac9c69a1d0097d1b2339e5db764e656f571518b222412
-generated: "2026-11-30T17:06:13.705514381Z"
+digest: sha256:553acb44bea71b353ed225264c168d03a9bc6838908aba8856bf0f93078cb0e8
+generated: "2026-12-07T17:13:08.663910775Z"
