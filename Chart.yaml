@@ -2,8 +2,8 @@ apiVersion: v2
 name: cloudkitty
 description: A Helm chart for Openstack Cloudkitty
 type: application
-version: 3.2.8
-appVersion: 22.0.0-10-g44288d7-15-23
+version: 3.2.9
+appVersion: 22.0.0-10-g44288d7-16-24
 sources:
 - https://github.com/NeCTAR-RC/cloudkitty-helm.git
 dependencies:
